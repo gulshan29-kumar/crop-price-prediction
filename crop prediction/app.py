@@ -2,7 +2,7 @@ from flask import Flask, request, render_template
 import numpy as np
 import pickle
 import os
-
+#this is a app to predict the best crop to be cultivated based on the given conditions. It uses a machine learning model that has been trained on various features such as Nitrogen, Phosphorus, Potassium, Temperature, Humidity, pH, and Rainfall. The app takes user input from a form, processes it, scales the features, and then makes a prediction using the loaded model. The result is displayed on the web page along with an image of the predicted crop.
 app = Flask(__name__)
 
 # Load models
